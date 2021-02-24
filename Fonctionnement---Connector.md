@@ -117,15 +117,13 @@ Les workers sont récuperer grâce a une url et sont placé dans un repertoire f
 ### Configuration des workers : 
 La configuration des workers est contenu dans des fichiers (.yaml) qui sont passé au connecteur.
 
-### Fonctionnement des workers : 
+## Fonctionnement des workers : 
 Les workers fonctionne grace à trois composants : Un client, une base de worker, et un worker type.
 
-Client gandalf :
+### Client gandalf :
 Voir librairie
 
-
-Worker base :  
-
+### Worker base :  
 Le worker base permet d’abstraire certaines fonctionnalités du worker tel que l’initialisation du client, et l’envoi de commande gérer par le
 worker.
 
