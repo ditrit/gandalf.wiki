@@ -28,24 +28,21 @@ Les messages reçus (soit de type event, soit de type command) sont simplement s
 Les messages envoyés (a priori par un worker et donc à travers un appel grpc) sont soit des command, soit des event.
 
 ### Envoi d'un message de type event:
-La shoset du connecteur n'est connectée qu'aux instances d'un unique agrégateur.
-
-Le message est envoyé simultanément sur chacune des connexions de la shoset;
-Le message est aussi stocké dans la fil d'attente locale du routeur de sorte à pouvoir être consommé par les workers du connecteur si besoin. 
+- La shoset du connecteur n'est connectée qu'aux instances d'un unique agrégateur.
+- Le message est envoyé simultanément sur chacune des connexions de la shoset;
+- Le message est aussi stocké dans la fil d'attente locale du routeur de sorte à pouvoir être consommé par les workers du connecteur si besoin. 
 	
 
 ### Reception d'un message de type event:
 
-Le message est receptionné. 
-Le message est stocké dans la file d’attente du routeur.
+- Le message est receptionné. 
+- Le message est stocké dans la file d’attente du routeur.
 
 
 ### Envoi d'un message type command:
-La shoset est connectée aux différentes instances d'un unique agrégateur.
-
-On identifie l'ensemble des connexions correspondant à ces instances : il s'agit de l'ensemble des connexions de la shoset.	
-On itère (en ordre aléatoire) sur ces connexions :
-
+- La shoset est connectée aux différentes instances d'un unique agrégateur.
+- On identifie l'ensemble des connexions correspondant à ces instances : il s'agit de l'ensemble des connexions de la shoset.	
+- On itère (en ordre aléatoire) sur ces connexions :
 - Envoi de la commande sur la connexion et attente (pendant un certain temps : timeout / nombre de connexions) d'un event en réponse
 - Si pas de réponse dans le délai, tentative sur la connexion suivante. 
 	
@@ -57,19 +54,19 @@ L'attente de la réponse s'effectue via un appel une fonction d'attente dans la 
 
 ### Reception d'un message type command :
 
-Le message est receptionné.
-Envoie d’un message de reception au connecteur source.
-Le message est stocké dans la file d’attente du routeur.
+- Le message est receptionné.
+- Envoie d’un message de reception au connecteur source.
+- Le message est stocké dans la file d’attente du routeur.
 	
 
 ### Envoi d'un message type config :
-La shoset est connectée aux différentes instances d'un unique agrégateur.
-On identifie l'ensemble des connexions correspondant à ces instances :il s'agit de l'ensemble des connexions de la shoset.
-Envoi de la config sur une connexion
+- La shoset est connectée aux différentes instances d'un unique agrégateur.
+- On identifie l'ensemble des connexions correspondant à ces instances :il s'agit de l'ensemble des connexions de la shoset.
+- Envoi de la config sur une connexion
 
 ### Reception d'un message type config :
 
-Le message est receptionné. Récupération du payload de la réponse. Mise à jour de la configuration et des langages pivots.
+- Le message est receptionné. Récupération du payload de la réponse. Mise à jour de la configuration et des langages pivots.
 
 ## Versions :
 Un connecteur possède une ou plusieurs versions de worker. Ces version influts sur la validation de la configuration d’un connecteur mais aussi sur les fonctions d’attente d’une commande.
@@ -87,8 +84,8 @@ Le connecteur envoie une commande au cluster pour récupérer sa configuration s
 
 
 ### Récupération des clés de configuration et validation
-Le connecteur récuperer les clés de configuration grâce a une url, type de connecteur, produit.
-Le clés concernant le type de connecteur doivent être présent sur {url}/{connecteurType}, celle concernant le produit sur {url}/{connecteurType}/{produit} et celle concernant la version sur {url}/{connecteurType}/{produit}/{version} .  Ensuit il verifie qu’il possède bien tous les elements pour demarré.
+- Le connecteur récuperer les clés de configuration grâce a une url, type de connecteur, produit.
+- Le clés concernant le type de connecteur doivent être présent sur {url}/{connecteurType}, celle concernant le produit sur {url}/{connecteurType}/{produit} et celle concernant la version sur {url}/{connecteurType}/{produit}/{version} .  Ensuit il verifie qu’il possède bien tous les elements pour demarré.
 
 
 ### Récupération des workers
@@ -96,8 +93,8 @@ Le connecteur récuperer les workers grâce a une url, type de connecteur, produ
 
 
 ### Exécutions des workers
-Le connecteur démarre les workers dans le répertoire donné et envoie par l’entrée standard les valeurs des clés de configurations.
-Le démarrage d'un worker entraîne l'envoi d'une commande à destination du connecteur, qui contient la liste des commandes que le worker implémente lui-même.
+- Le connecteur démarre les workers dans le répertoire donné et envoie par l’entrée standard les valeurs des clés de configurations.
+- Le démarrage d'un worker entraîne l'envoi d'une commande à destination du connecteur, qui contient la liste des commandes que le worker implémente lui-même.
 
 ### Validation de la configuration
 Le connecteur valide sa configuration par rapport à celle attendue, et démarre si la configuration est valide. Dans le cas contraire, le connecteur s’arrête.
@@ -128,13 +125,13 @@ Le worker base permet d’abstraire certaines fonctionnalités du worker tel que
 worker.
 
 Il s’agit d’une structure composé de :
-Version : La version du worker
-Commandes : La liste des commandes gérer par le worker.
-Client : Un client gandalf 
-Deux fonctions surchargeables : 
--Start func() clientGandalf: Permettant de passé au worker sont nom logique, timeout 	max, et les 	adresses gRPC de ces
+- Version : La version du worker
+- Commandes : La liste des commandes gérer par le worker.
+- Client : Un client gandalf 
+- Deux fonctions surchargeables : 
+  - Start func() clientGandalf: Permettant de passé au worker sont nom logique, timeout 	max, et les 	adresses gRPC de ces
 connecteurs.
--SendCommands func(clientGandalf, version, commandes) Permettant d’envoyer a la partie routeur les 	listes des commandes gérer 	par le worker, ce qui lui permettra de validé ca configuration.
+  - SendCommands func(clientGandalf, version, commandes) Permettant d’envoyer a la partie routeur les 	listes des commandes gérer 	par le worker, ce qui lui permettra de validé ca configuration.
 
 ## Creation des workers :
 Pour créer des workers, il est nécessaire d’avoir un client gandalf, une base de worker, et un worker type dans le langage de programmation choisis.
