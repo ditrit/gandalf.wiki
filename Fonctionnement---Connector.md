@@ -12,8 +12,8 @@ Les connecteurs sont structurés en deux niveaux :
 - Le routeur du connecteur réceptionne et met à disposition des messages dans une file d'attente. 
 	
 - Les workers accèdent et émettent des messages par l'intermédiaire du routeur en utilisant grpc.
-Le routage n'a donc de sens qu'au niveau du routeur.
-Un routeur (et donc un connecteur) particulier possède une unique shoset.
+-- Le routage n'a donc de sens qu'au niveau du routeur.
+-- Un routeur (et donc un connecteur) particulier possède une unique shoset.
 	
 	
 
