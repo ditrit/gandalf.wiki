@@ -1,33 +1,19 @@
-Fonctionnement
-connecteur :
+# Fonctionnement connecteur :
 
 
+Les connecteurs ont pour fonction d’executer des commandes sur des outils.
 
+## Configuration :
+Voir configuration
 
-Les connecteurs ont pour
-fonction d’executer des commandes sur des outils.
-Configuration
-:
-Voir
-configuration
-Organisation
-connecteur :
-Les
-connecteurs sont structurés en deux niveaux :
+## Organisation connecteur :
+Les connecteurs sont structurés en deux niveaux :
 
-	Le
-	routeur du
-	connecteur réceptionne et met à disposition des messages dans une
-	file d'attente. 
+-Le routeur du connecteur réceptionne et met à disposition des messages dans une file d'attente. 
 	
-	Les workers
-	accèdent et émettent des messages par l'intermédiaire du routeur
-	en utilisant grpc.
-Le routage n'a donc de sens qu'au niveau du
-	routeur.
-Un
-	routeur (et donc un connecteur) particulier possède une unique
-	shoset.
+-Les workers accèdent et émettent des messages par l'intermédiaire du routeur en utilisant grpc.
+Le routage n'a donc de sens qu'au niveau du routeur.
+Un routeur (et donc un connecteur) particulier possède une unique shoset.
 	
 	
 
