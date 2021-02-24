@@ -1,32 +1,10 @@
-Le système d'administration Gandalf
+# Les différents niveau d'administration Gandalf
 
-Un système Gandalf est structuré en trois couches distinctes :
-
-Le cluster constitue le coeur du système. Le constitue la couche la plus enfouie d'un système Gandalf. Il a pour rôles :
-
-d'assurer le bon acheminement de l'ensemble des messages vers la bonne destination,
-
-de permettre la gestion des ressources (tenants, utlisateurs, contextes applicatifs, rôles, droits d'accès, agrégateurs, types de connecteurs, connecteurs, ...)
-
-de superviser la configuration des composants du système,
-
-de gérer l'historisation et le stockage des messages au fil de l'eau.
-
-Les agrégateurs sont les seuls composants (à l'exception de la CLI pour les super-administrateurs) qui peuvent communiquer directement avec le cluster d'un système Gandalf. Ils on justement pour rôle de dresser une barrière entre, d'une part, les connecteurs et les utlisateurs, et d'autre part le cluster. Plus précisément, les agrégateurs :
-
-gèrent les communications avec le cluster
-
-effectuent le filtrage de tenant (un agrégateur n'accepte et ne génère du trafic que sur le tenant dont il fait partie)
-
-Les connecteurs sont les composants d'un système Gandalf qui permettent l'échange d'information depuis et vers les produits.
-
-Les différents niveau d'administration Gandalf
-
-Les super administrateurs
+## Les super administrateurs
 
 Les super-administrateurs sont les utilisateurs de plus haut niveau Gandalf. Ils sont les seuls à pouvoir gérer les tenants. Les comptes super administrateurs ne peuvent être que des comptes locaux de la solution Gandalf. Contrairement aux comptes utlisateurs définis au sein d'un tenant (à l'exception notable des administrateurs de tenant), ils ne peuvent être synchronisés avec un annnuaire d'entreprise où utiliser la délagation d'identité.
 
-Rôles et fonctions :
+### Rôles et fonctions :
 
 Les super-administrateurs peuvent :
 
@@ -46,7 +24,7 @@ Les super-administrateurs ne peuvent pas :
 
 réaliser d'action, quelle qu'elle soit, au sein d'un tenant particulier. Ce rôle est dévolu aux administrateurs et aux utilisateurs de tenant.
 
-Compte de secours du super administrateur
+### Compte de secours du super administrateur
 
 Un système Gandalf comporte toujours au minimum deux comptes de super-administrateurs, de sorte qu'il existe nécessairement un compte desecours au cas de non disponiblité de la personne physique ou du mot de passe associés à un compte de super-administrateur. Il est donc impossible de supprimer un compte de super-administrateur s'il n'en existe pas au moins 3 sur le système.
 
@@ -70,7 +48,7 @@ supprimer un compte de type super administrateur s'il y a plus de 2 comptes supe
 
 La création d'un compte de type super-administrateur génère un mot de passe temporaire. Comme pour le premier super administrateur, tout nouveau super administrateur doit changer son mot de passe à sa première connexion.
 
-Ajout / suppression des membres du cluster
+### Ajout / suppression des membres du cluster
 
 Un super administrateur peut déclarer l'ajout d"un membre au cluster. Plusieurs membres de cluster peuvent être déclarés sans encore avoir été créés / démarrés. Il est ainsi possible de gérer dynamiquement l'adaptation à la charge du cluster en démarrant seulement certains des membres déclarés.
 
@@ -82,7 +60,7 @@ Un super administrateur peut supprimer un membre du cluster. Cette suppression c
 
 Il n'est pas possible de supprimer le dernier membre d'un cluster.
 
-Gestion des tenants
+### Gestion des tenants
 
 Seuls les super-administrateurs peuvent créer et configurer des tenants.
 
@@ -94,7 +72,7 @@ Un compte d'administrateur de tenant local est créé automatiquement lors de la
 
 Au sein du tenant, un domaine applicatif racine par défaut est créé. Il correspond au tenant lui-même, c'est à dire au périmètre de l'ensemble des ressources qui constitueront le tenant.
 
-Redémarrage / rechargement d'un cluster Gandalf
+### Redémarrage / rechargement d'un cluster Gandalf
 
 Un super administrateur peut provoquer le redémarrage du cluster. Cette action provoquera le redémarrage de chaque membre du cluster l'un derrière l'autre. Lors de son redémarrage, le membre du cluster se met à jour si nécessaire et recharge sa configuration. Ce mécanisme permet de déployer aisément les mises à jour du cluster Gandalf sans interruption de service.
 
@@ -102,7 +80,7 @@ La mise à jour des autres composants Gandalf (agrégateurs et connecteurs) sont
 
 Les mises à jour peuvent être planifiées de manière ponctuelle ou récurrentes de manière automatique (mécanisme d'auto update).
 
-Configuration de niveau cluster
+### Configuration de niveau cluster
 
 Les super administrateurs peuvent modifier la configuration du cluster. Il s'agit notamment :
 
@@ -112,7 +90,7 @@ de la configuration de la base de données secondaire [non existant pour le MVP]
 
 de l'url de base du repository Gandalf (par défaut le git Gandalf)
 
-Les administrateurs de tenant
+## Les administrateurs de tenant
 
 Les administrateurs de tenant sont les utilisateurs possédant les droits de plus haut niveau au sein d'un tenant d'un système Gandalf. Ils sont les seuls à pouvoir gérer les agrégateurs du tenant.
 
@@ -120,7 +98,7 @@ A l'exception des super administrateurs, l'ensemble des utilisateurs d'un systè
 
 Le premier compte administrateur de tenant créé pour un tenant (cf. Gestion des tenant ci-dessus) est un compte local dont l'identifiant est "tenantadmin". Ce compte particulier est créé en même temps que le tenant lui même. Son mot de passe doit être changé à la première connexion.
 
-Rôles et fonctions :
+### Rôles et fonctions :
 
 Les administrateurs de tenant peuvent :
 
@@ -134,7 +112,7 @@ déclarer et gérer les agrégateurs du tenant ;
 
 redémarrer / mettre à jour les composants Gandalf du tenant dans sa globalité,
 
-Gestion des administrateurs de tenant
+### Gestion des administrateurs de tenant
 
 Un compte administrateur de tenant permet à celui qui l'utilise de gérer les comptes d'administrateur de tenant du tenant auquel il appartient. Cette gestion respecte les mêmes principes que les comptes de type super administrateur :
 
@@ -146,7 +124,7 @@ un administrateur de tenant ne peut supprimer un compte administrateur de tenant
 
 Contrairement aux autres comptes utlisateurs au sein du même tenant, les comptes administrateur de tenant ne peuvent être synchronisés avec un annnuaire d'entreprise où utiliser la délagation d'identité.
 
-Gérer la configuration du tenant
+### Gérer la configuration du tenant
 
 Les administrateurs de tenant peuvent gérer la configuration du tenant. Il s'agit notamment :
 
@@ -156,7 +134,7 @@ de la configuration de la chaîne d'authentification (local, ldap/ad, délégati
 
 l'url du repository Gandalf pour le tenant (par défaut celle définie au niveau cluster)
 
-Gestion des utilisateurs du tenant
+### Gestion des utilisateurs du tenant
 
 Les administrateurs de tenant peuvent gérer (créer, midifier, supprimer) les utilisateurs du tenant.
 
@@ -174,7 +152,7 @@ Si les droits nécessaires lui ont été octroyés, un utlisateur du domaine peu
 
 Par contre, les utilisateurs du domaine ne peuvent en aucun cas créer ou supprimer les agrégateurs. seuls les administrateurs de tenant le peuvent.
 
-Gestion des agrégateurs
+### Gestion des agrégateurs
 
 Un agrégateur ne peut faire parte que d'un seul tenant et est caractérisé au sein de son tenant par son nom logique;
 
@@ -192,7 +170,7 @@ Un super administrateur de tenant peut supprimer une instance d'agragétaur. Cet
 
 Il n'est possible de supprimer la dernière instance d'un agrégateur que aucun connecteur n'est déclaré pour cet agrégateur.
 
-Redémarrage / rechargement d'un tenant
+### Redémarrage / rechargement d'un tenant
 
 Un administrateur de tenant peut provoquer le redémarrage de l'ensemble des agrégateurs Gandalf de son tenant. Cette action provoquera le redémarrage de chaque instance de chaque agrégateur les uns derière les autres. Lors de son redémarrage, l'instance de l'aggrégateur se met à jour si nécessaire et recharge sa configuration. Ce mécanisme permet de déployer aisément les mises à jour des agrégateurs Gandalf sans interruption de service.
 
@@ -200,7 +178,7 @@ La mise à jour des agrégateur une fois effectuée, la mise à jour des connect
 
 Les administrateurs de tenant peuvent planifier de manière ponctuelle ou récurrentes des mises à jour automatiques (mécanisme d'auto update).
 
-Le rôles administrateur au sein d'un tenant
+### Le rôles administrateur au sein d'un tenant
 
 Ils permettent de gèrer les domaines, les utlisateurs, les contextes applicatifs, la définition des habilitations et les connecteurs. En fonction des rôles qui luis sont affectés, un administrateur pourra gérer ou non un type de ressource. Les rôles d'administration définis par défaut dans un système Gandalf sont les suivants :
 
