@@ -11,3 +11,7 @@ Le cluster Gandalf trace et fait transiter les commandes et les événements.
 Les agrégateurs Gandalf cloisonnent et simplifient l’architecture réseau.
 ### Connector : 
 Les connecteurs Gandalf assurent la communication avec les briques du SI.
+
+
+## Content : 
+[Fonctionnement](Fonctionnement)
