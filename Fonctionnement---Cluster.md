@@ -15,24 +15,24 @@ Les membres du cluster sont accédés par chacun des agrégateurs d'une solution
 
 ### Réception/Envoi d'un message de type event:
 
-Un message est transmis par une instance d'agrégateur.
-Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
-Le message est transmis à tous les agrégateurs du tenant (à l'exception de celui qui en était à l'origine). 
+- Un message est transmis par une instance d'agrégateur.
+- Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
+- Le message est transmis à tous les agrégateurs du tenant (à l'exception de celui qui en était à l'origine). 
 	
 	
 ### Réception/Envoi d'un message de type command:
 
-Un message est transmis par une instance d'agrégateur. 
-Le cluster détermine la destination à lui donner : "quel agrégateur et quel connecteur va traiter cette commande (en tenant compte du tenant)".
-Le connecteur destination est insérées dans le message (Target). 
-Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
-Le message est transmis vers l'agrégateur destination.
+- Un message est transmis par une instance d'agrégateur. 
+- Le cluster détermine la destination à lui donner : "quel agrégateur et quel connecteur va traiter cette commande (en tenant compte du tenant)".
+- Le connecteur destination est insérées dans le message (Target). 
+- Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
+- Le message est transmis vers l'agrégateur destination.
 	
 ### Réception/Envoi d'un message de type config:
-Un message est transmis par une instance d'agrégateur. 
-Le cluster recupere la configuration et les langages pivots de tous les connecteurs.
-Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
-Le message est transmis vers l'agrégateur source. 
+- Un message est transmis par une instance d'agrégateur. 
+- Le cluster recupere la configuration et les langages pivots de tous les connecteurs.
+- Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
+- Le message est transmis vers l'agrégateur source. 
 	
 
 ## Base de données :
