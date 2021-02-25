@@ -31,7 +31,13 @@ Les membres du cluster sont accédés par chacun des agrégateurs d'une solution
 - Le cluster recupere la configuration et les langages pivots de tous les connecteurs.
 - Le message est tracé (stocké dans le puits de donnée au niveau du cluster) 
 - Le message est transmis vers l'agrégateur source. 
-	
+
+### Réception/Envoi d'un message de type configuration
+
+### Réception/Envoi d'un message de type configuration database
+
+### Réception/Envoi d'un message de type secret
+
 
 # Base de données
 La base de données est embarqué dans les différents noeuds du cluster gandalf. Pour un noeud gandalf il y a un noeud cockroach. 
