@@ -1,8 +1,6 @@
 L'agrégateur a pour fonction d'agréger les différents connecteurs en fonction de
 la topologie réseau et de cloisonner les tenants.
 
-# Demarrage
-
 
 # Communication
 ## Type de message
@@ -48,3 +46,25 @@ Le message, le type de sa provenance ("connecteur" ou "cluster") et sa provenanc
 
 
 ### Réception/Envoi d'un message de type secret
+
+
+
+# Fonctionnement
+Un aggregateur s'initialise en plusieurs étape :
+
+
+## Communication
+Le connecteur met en place sa Shoset, et se connecte aux instances du cluster.
+
+## Validation du secret
+L'aggregateur envoie une commande au cluster pour validé son secret.
+
+## Récupération de la configuration logique
+L'aggregateur envoie une commande au cluster pour sauvegarder et mettre a jour sa configuration logique.
+
+
+## Récupération de la configuration database
+L'aggregateur envoie une commande au cluster pour récupérer les informations de connection a la base de données.
+
+## Demarrage API
+L'aggregateur demarre son API
