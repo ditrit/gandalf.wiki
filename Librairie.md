@@ -54,10 +54,10 @@ Permet d’attendre un message d’un topic
 # Creation
 
 ## Recuperation du projet protobuf
-[protobuff](https://github.com/ditrit/gandalf/tree/master/libraries/protobuf)
+Il suffit de clone le projet [protobuff](https://github.com/ditrit/gandalf/tree/master/libraries/protobuf)
 
 ## Compilation
-[documentation](grpc.io/docs/languages/go/quickstart)
+Pour compiler le projet il suffit de lire la [documentation](grpc.io/docs/languages/go/quickstart)
 
 Remarque: Il existe une version compilé du projet sur [gogrpc](https://github.com/ditrit/gandalf/tree/master/libraries/gogrpc)
 
