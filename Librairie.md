@@ -6,7 +6,7 @@ NewClientGandalf(identity, timeout string, clientConnections []string)
 ```
 - identity: Nom logique du connector 
 - timeout: Timeout maximum d’envoi de message
-- clientConnections : Adresses de bind Grpc des connecteurs 
+- clientConnections: Adresses de bind Grpc des connecteurs 
 	
 
 # Fonctionnement
