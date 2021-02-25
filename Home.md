@@ -15,6 +15,9 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
 
 ## Content : 
 - [Fonctionnement](Fonctionnement)
+  - [Fonctionnement Cluster](Fonctionnement-Cluster)
+  - [Fonctionnement Aggregator](Fonctionnement-Aggregator)
+  - [Fonctionnement Connector](Fonctionnement-Connector)
 - [Configuration](Configuration)
 - [Administration](Administration)
   - [Les super administrateurs](Administration#Les-super-administrateurs)
