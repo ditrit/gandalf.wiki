@@ -75,6 +75,18 @@ Un connecteur s'initialise en plusieurs étape :
 ## Communication
 Le connecteur met en place sa Shoset, son serveur gRPC, et se connecte aux instances d'agrégateurs.
 
+## Secret
+Le connecteur envoie une commande au cluster par le biai de son aggregateur pour validé son secret.
+
+## Configuration Logique
+Le connecteur envoie une commande au cluster par le biai de son aggregateur pour sauvegarder et mettre a jour sa configuration logique.
+
+## Worker Admin
+Le connecteur demarre son worker admin.
+
+
+
+## TODO WORKER ADMIN
 ## Récupération de la configuration et des langages pivots
 Le connecteur envoie une commande au cluster pour récupérer sa configuration stockée en base de donnée ainsi que la totalité des langages pivots utilisés par les connecteurs.
 
@@ -94,7 +106,8 @@ Le connecteur récuperer les workers grâce a une url, type de connecteur, produ
 ## Validation de la configuration
 Le connecteur valide sa configuration par rapport à celle attendue, et démarre si la configuration est valide. Dans le cas contraire, le connecteur s’arrête.
 
-# Workers :
+
+## TODO Workers :
 Les workers sont la partie fonctionnelle d’un connecteur.
 
 ## Démarrage des workers
