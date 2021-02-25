@@ -42,17 +42,22 @@ Les membres du cluster sont accédés par chacun des agrégateurs d'une solution
 
 Un cluster s'initialise en plusieurs étapes:
 
-Si il s'agit du premier noeud:
-- Communication: Le cluster met en place sa Shoset.
-- Base de donnée: Le cluster créer et initialise la base de donnée si elle n'existe pas.
-- API: Le cluster demarre son API
+## Communication
+Le cluster met en place sa Shoset.
 
-Si il s'agit d'autre noeud:
-- Communication: Le cluster met en place sa Shoset.
-- Secret: Le cluster envoie une commande a un autre cluster pour validé son secret.
-- Configuration logique: Le cluster envoie une commande au cluster pour sauvegarder et mettre a jour sa configuration logique.
-- Base de donnée:: Le cluster demarre un noeud cockroach
-- API: Le cluster demarre son API
+## Secret
+Le cluster envoie une commande a un autre cluster pour validé son secret (sauf 1er cluster).
+
+## Configuration logique
+Le cluster envoie une commande au cluster pour sauvegarder et mettre a jour sa configuration logique (sauf 1er cluster).
+
+## Base de donnée
+Le cluster créer et initialise la base de donnée si elle n'existe pas (1er cluster).
+Le cluster demarre un noeud cockroach
+
+## API
+Le cluster demarre son API
+
 
 # Base de données
 La base de données est embarqué dans les différents noeuds du cluster gandalf. Pour un noeud gandalf il y a un noeud cockroach. 
