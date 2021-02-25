@@ -29,7 +29,7 @@ Les messages sont tous issus de la même base.
 - Event : Le nom de l’event
 - ReferenceUUID : la réference à l’UUID d’une commande
 
-## Config (En cours)
+## Config
 - Target :
 - Command :
 - Context :
