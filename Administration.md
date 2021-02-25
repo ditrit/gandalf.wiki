@@ -2,7 +2,7 @@
 
 Les super-administrateurs sont les utilisateurs de plus haut niveau Gandalf. Ils sont les seuls à pouvoir gérer les tenants. Les comptes super administrateurs ne peuvent être que des comptes locaux de la solution Gandalf. Contrairement aux comptes utlisateurs définis au sein d'un tenant (à l'exception notable des administrateurs de tenant), ils ne peuvent être synchronisés avec un annnuaire d'entreprise où utiliser la délagation d'identité.
 
-## Rôles et fonctions :
+## Roles et fonctions :
 
 Les super-administrateurs peuvent :
 
@@ -70,7 +70,7 @@ Un compte d'administrateur de tenant local est créé automatiquement lors de la
 
 Au sein du tenant, un domaine applicatif racine par défaut est créé. Il correspond au tenant lui-même, c'est à dire au périmètre de l'ensemble des ressources qui constitueront le tenant.
 
-## Redémarrage / rechargement d'un cluster Gandalf
+## Redemarrage / rechargement d'un cluster Gandalf
 
 Un super administrateur peut provoquer le redémarrage du cluster. Cette action provoquera le redémarrage de chaque membre du cluster l'un derrière l'autre. Lors de son redémarrage, le membre du cluster se met à jour si nécessaire et recharge sa configuration. Ce mécanisme permet de déployer aisément les mises à jour du cluster Gandalf sans interruption de service.
 
@@ -96,7 +96,7 @@ A l'exception des super administrateurs, l'ensemble des utilisateurs d'un systè
 
 Le premier compte administrateur de tenant créé pour un tenant (cf. Gestion des tenant ci-dessus) est un compte local dont l'identifiant est "tenantadmin". Ce compte particulier est créé en même temps que le tenant lui même. Son mot de passe doit être changé à la première connexion.
 
-## Rôles et fonctions :
+## Roles et fonctions :
 
 Les administrateurs de tenant peuvent :
 
@@ -122,7 +122,7 @@ un administrateur de tenant ne peut supprimer un compte administrateur de tenant
 
 Contrairement aux autres comptes utlisateurs au sein du même tenant, les comptes administrateur de tenant ne peuvent être synchronisés avec un annnuaire d'entreprise où utiliser la délagation d'identité.
 
-## Gérer la configuration du tenant
+## Gerer la configuration du tenant
 
 Les administrateurs de tenant peuvent gérer la configuration du tenant. Il s'agit notamment :
 
@@ -150,7 +150,7 @@ Si les droits nécessaires lui ont été octroyés, un utlisateur du domaine peu
 
 Par contre, les utilisateurs du domaine ne peuvent en aucun cas créer ou supprimer les agrégateurs. seuls les administrateurs de tenant le peuvent.
 
-## Gestion des agrégateurs
+## Gestion des agregateurs
 
 Un agrégateur ne peut faire parte que d'un seul tenant et est caractérisé au sein de son tenant par son nom logique;
 
@@ -168,7 +168,7 @@ Un super administrateur de tenant peut supprimer une instance d'agragétaur. Cet
 
 Il n'est possible de supprimer la dernière instance d'un agrégateur que aucun connecteur n'est déclaré pour cet agrégateur.
 
-## Redémarrage / rechargement d'un tenant
+## Redemarrage / rechargement d'un tenant
 
 Un administrateur de tenant peut provoquer le redémarrage de l'ensemble des agrégateurs Gandalf de son tenant. Cette action provoquera le redémarrage de chaque instance de chaque agrégateur les uns derière les autres. Lors de son redémarrage, l'instance de l'aggrégateur se met à jour si nécessaire et recharge sa configuration. Ce mécanisme permet de déployer aisément les mises à jour des agrégateurs Gandalf sans interruption de service.
 
@@ -176,7 +176,7 @@ La mise à jour des agrégateur une fois effectuée, la mise à jour des connect
 
 Les administrateurs de tenant peuvent planifier de manière ponctuelle ou récurrentes des mises à jour automatiques (mécanisme d'auto update).
 
-## Le rôles administrateur au sein d'un tenant
+## Le roles administrateur au sein d'un tenant
 
 Ils permettent de gèrer les domaines, les utlisateurs, les contextes applicatifs, la définition des habilitations et les connecteurs. En fonction des rôles qui luis sont affectés, un administrateur pourra gérer ou non un type de ressource. Les rôles d'administration définis par défaut dans un système Gandalf sont les suivants :
 
