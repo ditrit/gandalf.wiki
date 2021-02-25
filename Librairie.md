@@ -1,6 +1,6 @@
 La librairie permet de communiquer en gRPC avec la partie router du connecteur.
 
-# Instanciation:
+# Instanciation
 ```
 NewClientGandalf(identity, timeout string, clientConnections []string)
 ```
@@ -9,7 +9,7 @@ NewClientGandalf(identity, timeout string, clientConnections []string)
 - clientConnections : Adresses de bind Grpc des connecteurs 
 	
 
-# Fonctionnement:
+# Fonctionnement
 ```
 SendCommand(request string, options *models.Options) 
 ```
@@ -59,16 +59,16 @@ WaitAllReplyByTopic(topic,referenceUUID, idIterator string)
 ```
 Permet d’attendre tous les messages d’un topic qui font réference a une commande
 
-# Création : 
+# Création
 
-## Récuperation du projet protobuf :
+## Récuperation du projet protobuf
 https://github.com/ditrit/gandalf/tree/master/libraries/protobuf
 
-## Compilation :
+## Compilation
 grpc.io/docs/languages/go/quickstart
 
 
-## Implémentation des fonctions :
+## Implémentation des fonctions
 Une fois les fichiers protobuf récuperé et compilé, il suffit d’implementer les fonctions une a une.
 
 Remarque :
