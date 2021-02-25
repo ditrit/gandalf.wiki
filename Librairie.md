@@ -59,9 +59,9 @@ WaitAllReplyByTopic(topic,referenceUUID, idIterator string)
 ```
 Permet d’attendre tous les messages d’un topic qui font réference a une commande
 
-# Création
+# Creation
 
-## Récuperation du projet protobuf
+## Recuperation du projet protobuf
 https://github.com/ditrit/gandalf/tree/master/libraries/protobuf
 
 ## Compilation
