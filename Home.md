@@ -23,6 +23,6 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
     - [Base](Message#Base)
     - [Command](Message#Command)
     - [Event](Message#Event)
-    - [Config](Message#Config)
+    - [Config](Message##Config)
 - [Librairie](Librairie)
 
