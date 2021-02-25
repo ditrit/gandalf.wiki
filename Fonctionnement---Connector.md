@@ -46,8 +46,6 @@ Les messages envoyés (a priori par un worker et donc à travers un appel grpc) 
 L'attente de la réponse s'effectue via un appel une fonction d'attente dans la file d'attente des événements avec un filtre sur l'uuid de la commande référencée.
 
 
-
-
 ### Reception d'un message type command
 
 - Le message est receptionné.
@@ -63,10 +61,6 @@ L'attente de la réponse s'effectue via un appel une fonction d'attente dans la 
 ### Reception d'un message type config
 
 - Le message est receptionné. Récupération du payload de la réponse. Mise à jour de la configuration et des langages pivots.
-
-# Versions
-Un connecteur possède une ou plusieurs versions de worker. Ces version influts sur la validation de la configuration d’un connecteur mais aussi sur les fonctions d’attente d’une commande.
-
 
 # Fonctionnement
 Un connecteur s'initialise en plusieurs étape :
@@ -84,7 +78,5 @@ Le connecteur envoie une commande au cluster par le biai de son aggregateur pour
 ## Worker Admin
 Le connecteur demarre son worker admin.
 
-
-
-
-
+# Versions
+Un connecteur possède une ou plusieurs versions de worker. Ces version influts sur la validation de la configuration d’un connecteur mais aussi sur les fonctions d’attente d’une commande.
