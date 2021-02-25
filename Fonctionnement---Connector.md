@@ -1,8 +1,5 @@
 Les connecteurs ont pour fonction d’executer des commandes sur des outils.
 
-# Configuration :
-Voir configuration
-
 # Organisation connecteur :
 Les connecteurs sont structurés en deux niveaux :
 
