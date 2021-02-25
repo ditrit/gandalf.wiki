@@ -54,11 +54,12 @@ Permet d’attendre un message d’un topic
 # Creation
 
 ## Recuperation du projet protobuf
-[lien protobuff](https://github.com/ditrit/gandalf/tree/master/libraries/protobuf)
+[protobuff](https://github.com/ditrit/gandalf/tree/master/libraries/protobuf)
 
 ## Compilation
-[lien documentation](grpc.io/docs/languages/go/quickstart)
+[documentation](grpc.io/docs/languages/go/quickstart)
 
+Remarque: Il existe une version compilé du projet sur [gogrpc](https://github.com/ditrit/gandalf/tree/master/libraries/gogrpc)
 
 ## Implementation des fonctions
 Une fois les fichiers protobuf récuperé et compilé, il suffit d’implementer les fonctions une a une.
