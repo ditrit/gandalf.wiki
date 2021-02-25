@@ -11,19 +11,23 @@ NewClientGandalf(identity, timeout string, clientConnections []string)
 
 # Fonctionnement
 ```
-SendCommand(request string, options *models.Options) 
+SendCommand(connectorType, command, timeout, payload string)
 ```
 Permet l’envoie de message de type command
 ```
-SendEvent(topic, event string, options *models.Options)
+SendAdminCommand(connectorType, command, timeout, payload string)
+```
+Permet l’envoie de message d'aministration
+```
+SendStop(major, minor int64)
+```
+Permet l'envoie de message pour stop une version d'un connecteur
+```
+SendEvent(topic, event, referenceUUID, timeout, payload string)
 ```
 Permet l’envoie de message de type event
-``` 
-SendReply(topic, event, referenceUUID string, options *models.Options) 
 ```
-Permet l’envoie de message de type event qui fait reference a une commande
-```
-SendCommandList(version int64, commands []string) 
+SendCommandList(major, minor int64, commands []string)
 ```
 Permet l’envoie de la version et la liste des commandes d’un worker
 ```
@@ -39,25 +43,13 @@ WaitCommand(command, idIterator string, version int64)
 ```
 Permet d’attendre un message de type command selon une version
 ```
-WaitEvent(event, topic, idIterator string)
+WaitEvent(topic, event, referenceUUID, idIterator string)
 ```
 Permet d’attendre un message de type event
 ```
-WaitReplyByEvent(topic, event, referenceUUID, idIterator string) 
-```
-Permet d’attendre un message de type event qui fait reference a une commande
-```
-WaitTopic(topic, idIterator string)
+WaitTopic(topic, referenceUUID, idIterator string)
 ```
 Permet d’attendre un message d’un topic
-```
-WaitReplyByTopic(topic, referenceUUID, idIterator string)
-```
-Permet d’attendre un message d’un topic qui fait réference a une commande
-```
-WaitAllReplyByTopic(topic,referenceUUID, idIterator string)
-```
-Permet d’attendre tous les messages d’un topic qui font réference a une commande
 
 # Creation
 
