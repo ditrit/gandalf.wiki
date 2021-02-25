@@ -8,8 +8,6 @@ Les connecteurs sont structurés en deux niveaux:
 - Les workers accèdent et émettent des messages par l'intermédiaire du routeur en utilisant grpc.
    - Le routage n'a donc de sens qu'au niveau du routeur.
    - Un routeur (et donc un connecteur) particulier possède une unique shoset.
-	
-# Demarage
 
 
 # Communication:
