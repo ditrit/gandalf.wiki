@@ -33,8 +33,8 @@ Les membres du cluster sont accédés par chacun des agrégateurs d'une solution
 - Le message est transmis vers l'agrégateur source. 
 	
 
-## Base de données
+# Base de données
 La base de données est embarqué dans les différents noeuds du cluster gandalf. Pour un noeud gandalf il y a un noeud cockroach. 
 
-## Sauvegarde des connexions
+# Sauvegarde des connexions
 Sauvegarde des connexions des clusters pour palier a une interuption de service.
