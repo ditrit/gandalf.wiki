@@ -1,4 +1,3 @@
-# Description:
 La librairie permet de communiquer en gRPC avec la partie router du connecteur.
 
 # Instanciation:
