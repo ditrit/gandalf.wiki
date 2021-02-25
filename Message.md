@@ -38,16 +38,15 @@ Les messages sont tous issus de la même base.
 - Context : le context applicatif de la commande
 
 ## Configuration
-- Target : Le connecteur cible de la commande
+- Target : Le connecteur cible de la commande (si besoin)
 - Command : Le nom de la commande
 - Context : le context applicatif de la commande
 
 ## Configuration Database
-- Target : Le connecteur cible de la commande
 - Command : Le nom de la commande
 - Context : le context applicatif de la commande
 
 ## Secret
-- Target : Le connecteur cible de la commande
+- Target : Le connecteur cible de la commande (si besoin)
 - Command : Le nom de la commande
 - Context : le context applicatif de la commande
