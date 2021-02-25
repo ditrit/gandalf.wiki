@@ -3,7 +3,7 @@ Les membres du cluster ont pour fonction de coordonner et de tracer tous les éc
 # Communication
 
 ## Type de message
-Voir message
+Voir [Message](Message)
 
 ## Connectivite
 Les membres du cluster sont accédés par chacun des agrégateurs d'une solution Gandalf. Le cluster a pour fonction de faire transiter les messages de types event et command en provenance et à destination des agrégateurs d'un même tenant :
