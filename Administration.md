@@ -22,11 +22,11 @@ Les super-administrateurs ne peuvent pas :
 
 réaliser d'action, quelle qu'elle soit, au sein d'un tenant particulier. Ce rôle est dévolu aux administrateurs et aux utilisateurs de tenant.
 
-## Compte de secours du super administrateur
+## Compte de secours
 
 Un système Gandalf comporte toujours au minimum deux comptes de super-administrateurs, de sorte qu'il existe nécessairement un compte desecours au cas de non disponiblité de la personne physique ou du mot de passe associés à un compte de super-administrateur. Il est donc impossible de supprimer un compte de super-administrateur s'il n'en existe pas au moins 3 sur le système.
 
-## Gestion des comptes de type super administrateur
+## Gestion des comptes
 
 Un premier compte super-administrateur est automatiquement créé lors du démarrage du premier membre de cluster d'un système Gandalf:
 
