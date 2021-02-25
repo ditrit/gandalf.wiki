@@ -1,8 +1,5 @@
 Les membres du cluster ont pour fonction de coordonner et de tracer tous les échanges à destination ou en provenance des agrégateurs.
 
-# Configuration :
-Voir configuration
-
 # Communication:
 
 ## Type de message :
