@@ -68,7 +68,7 @@ https://github.com/ditrit/gandalf/tree/master/libraries/protobuf
 grpc.io/docs/languages/go/quickstart
 
 
-## Implémentation des fonctions
+## Implementation des fonctions
 Une fois les fichiers protobuf récuperé et compilé, il suffit d’implementer les fonctions une a une.
 
 Remarque :
