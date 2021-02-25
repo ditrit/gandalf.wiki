@@ -54,7 +54,7 @@ Un aggregateur s'initialise en plusieurs étape :
 
 
 ## Communication
-Le connecteur met en place sa Shoset, et se connecte aux instances du cluster.
+L'aggregateur met en place sa Shoset, et se connecte aux instances du cluster.
 
 ## Validation du secret
 L'aggregateur envoie une commande au cluster pour validé son secret.
