@@ -96,7 +96,7 @@ A l'exception des super administrateurs, l'ensemble des utilisateurs d'un systè
 
 Le premier compte administrateur de tenant créé pour un tenant (cf. Gestion des tenant ci-dessus) est un compte local dont l'identifiant est "tenantadmin". Ce compte particulier est créé en même temps que le tenant lui même. Son mot de passe doit être changé à la première connexion.
 
-## Roles et fonctions
+## Roles et fonctions administrateurs de tenant
 
 Les administrateurs de tenant peuvent :
 
