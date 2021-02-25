@@ -2,7 +2,7 @@
 
 Les super-administrateurs sont les utilisateurs de plus haut niveau Gandalf. Ils sont les seuls à pouvoir gérer les tenants. Les comptes super administrateurs ne peuvent être que des comptes locaux de la solution Gandalf. Contrairement aux comptes utlisateurs définis au sein d'un tenant (à l'exception notable des administrateurs de tenant), ils ne peuvent être synchronisés avec un annnuaire d'entreprise où utiliser la délagation d'identité.
 
-## Roles et fonctions :
+## Roles et fonctions
 
 Les super-administrateurs peuvent :
 
@@ -96,7 +96,7 @@ A l'exception des super administrateurs, l'ensemble des utilisateurs d'un systè
 
 Le premier compte administrateur de tenant créé pour un tenant (cf. Gestion des tenant ci-dessus) est un compte local dont l'identifiant est "tenantadmin". Ce compte particulier est créé en même temps que le tenant lui même. Son mot de passe doit être changé à la première connexion.
 
-## Roles et fonctions :
+## Roles et fonctions
 
 Les administrateurs de tenant peuvent :
 
