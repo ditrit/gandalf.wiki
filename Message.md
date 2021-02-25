@@ -1,5 +1,5 @@
 # Type
-La communication se fait par le biais de trois types de message : 
+La communication se fait par le biais de six types de message : 
 
 - Command: Sert à l’envoi de commande à executer par les Workers
 - Event: Sert à l’envoi d’event d’information ou de réponse au Command. 
