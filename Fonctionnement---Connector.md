@@ -66,59 +66,58 @@ L'attente de la réponse s'effectue via un appel une fonction d'attente dans la 
 
 - Le message est receptionné. Récupération du payload de la réponse. Mise à jour de la configuration et des langages pivots.
 
-## Versions
+# Versions
 Un connecteur possède une ou plusieurs versions de worker. Ces version influts sur la validation de la configuration d’un connecteur mais aussi sur les fonctions d’attente d’une commande.
 
 
-## Fonctionnement
+# Fonctionnement
 Un connecteur s'initialise en plusieurs étape :
 
 
-### Communication
+## Communication
 Le connecteur met en place sa Shoset, son serveur gRPC, et se connecte aux instances d'agrégateurs.
 
-### Récupération de la configuration et des langages pivots
+## Récupération de la configuration et des langages pivots
 Le connecteur envoie une commande au cluster pour récupérer sa configuration stockée en base de donnée ainsi que la totalité des langages pivots utilisés par les connecteurs.
 
 
-### Récupération des clés de configuration et validation
+## Récupération des clés de configuration et validation
 - Le connecteur récuperer les clés de configuration grâce a une url, type de connecteur, produit.
 - Le clés concernant le type de connecteur doivent être présent sur {url}/{connecteurType}, celle concernant le produit sur {url}/{connecteurType}/{produit} et celle concernant la version sur {url}/{connecteurType}/{produit}/{version} .  Ensuit il verifie qu’il possède bien tous les elements pour demarré.
 
 
-### Récupération des workers
+## Récupération des workers
 Le connecteur récuperer les workers grâce a une url, type de connecteur, produit (il s’agit de la même url que pour la récupération des clés) : {url}/{connecteurType}/{produit}/{version}.
 
-
-### Exécutions des workers
+## Exécutions des workers
 - Le connecteur démarre les workers dans le répertoire donné et envoie par l’entrée standard les valeurs des clés de configurations.
 - Le démarrage d'un worker entraîne l'envoi d'une commande à destination du connecteur, qui contient la liste des commandes que le worker implémente lui-même.
 
-### Validation de la configuration
+## Validation de la configuration
 Le connecteur valide sa configuration par rapport à celle attendue, et démarre si la configuration est valide. Dans le cas contraire, le connecteur s’arrête.
 
-## Workers :
+# Workers :
 Les workers sont la partie fonctionnelle d’un connecteur.
 
-### Démarrage des workers
+## Démarrage des workers
 
 
 Les workers sont demarrés par la partie routeur d’un connecteur apres avoir récupérer ca configuration. Ce qui lui permet de validé ca configuration. De plus la configuration des workers (hors nom logique, adresse de bind gRPC, et le timeout) sont passé par l’entrée standard du worker sous forme de json.
 
-### Récupération des workers
+## Récupération des workers
 
 Les workers sont récuperer grâce a une url et sont placé dans un repertoire fournis lors de la configuration d’un connecteur. L’organisation des repertoires de l’url cible doit être : {url}/{connecteurType}/{produit}/{version}
 
-### Configuration des workers
+## Configuration des workers
 La configuration des workers est contenu dans des fichiers (.yaml) qui sont passé au connecteur.
 
-## Fonctionnement des workers
+# Fonctionnement des workers
 Les workers fonctionne grace à trois composants : Un client, une base de worker, et un worker type.
 
-### Client gandalf
+## Client gandalf
 Voir [Librairie](Librairie)
 
-### Worker base 
+## Worker base 
 Le worker base permet d’abstraire certaines fonctionnalités du worker tel que l’initialisation du client, et l’envoi de commande gérer par le
 worker.
 
@@ -131,13 +130,13 @@ Il s’agit d’une structure composé de:
 connecteurs.
   - SendCommands func(clientGandalf, version, commandes) Permettant d’envoyer a la partie routeur les 	listes des commandes gérer 	par le worker, ce qui lui permettra de validé ca configuration.
 
-## Creation des workers
+# Creation des workers
 Pour créer des workers, il est nécessaire d’avoir un client gandalf, une base de worker, et un worker type dans le langage de programmation choisis.
 
 
-### Client gandalf
+## Client gandalf
 Voir librairie
-### Worker base 
+## Worker base 
 Voir plus haut
-### Worker produit
+## Worker produit
 Il suffit ensuite de créer un worker produit qui implémente les commande du connecteur type sous forme de thread. Celle ci seront demaré par la fonction Run() du connecteur type. Il est aussi nécessaire de recuperer la configuration des workers dans l’entrée standard sous forme de json.
