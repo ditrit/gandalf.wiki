@@ -30,4 +30,4 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
     - [Creation](Librairie#Creation)
         - [Récuperation du projet protobuf](Librairie#Recuperation-du-projet-protobuf)
         - [Compilation](Librairie#Compilation)
-        - [Implementation des fonctions](Librairie#Implémentation-des-fonctions)
+        - [Implementation des fonctions](Librairie#Implementation-des-fonctions)
