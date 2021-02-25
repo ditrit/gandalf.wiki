@@ -1,9 +1,6 @@
 L'agrégateur a pour fonction d'agréger les différents connecteurs en fonction de
 la topologie réseau et de cloisonner les tenants.
 
-# Configuration :
-Voir configuration
-
 # Communication :
 ## Type de message :
 
