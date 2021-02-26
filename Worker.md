@@ -76,12 +76,8 @@ worker := worker.NewWorker(major, minor)
 ```
 
 - Il suffit ensuite d'implementer les fonctions voulu pour le connecteur.
-  - Command
 ```
 {Nom_fonction}(clientGandalf *goclient.ClientGandalf, major int64, command msg.Command)
-```
-  - Event
-```
 {Nom_fonction}(clientGandalf *goclient.ClientGandalf, major int64, event msg.Event)
 ```
 
