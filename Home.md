@@ -38,6 +38,7 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
   - [Configuration Cluster](Configuration-Cluster)
   - [Configuration Aggregator](Configuration-Aggregator)
   - [Configuration Connector](Configuration-Connector)
+  - [Configuration Cli](Configuration-Cli)
 - [Administration](Administration)
   - [Les super administrateurs](Administration#Les-super-administrateurs)
   - [Les administrateurs de tenant](Administration#Les-administrateurs-de-tenant)
