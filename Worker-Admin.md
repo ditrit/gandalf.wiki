@@ -39,3 +39,20 @@ Le connecteur récuperer les workers grâce a une url (il s’agit de la même u
 
 ### Validation de la configuration
 Le connecteur valide sa configuration par rapport à celle attendue, et démarre si la configuration est valide. Dans le cas contraire, le connecteur s’arrête.
+
+## Auto Update
+
+Le worker admin met en place la mise à jour selon l'option spécifié:
+ - Si auto, le worker admin cherchera a se mettre a jour toute les minutes.
+ - Si manual, le worker admin attendra des commandes de mise à jours.
+ - Si planned, le worker admin se mettra à jour à l'heure spécifié.
+
+## Mise en place des commandes
+
+### ADMIN_GET_WORKER
+
+
+### ADMIN_START_WORKER
+### ADMIN_STOP_WORKER
+### ADMIN_GET_LAST_VERSION_WORKER
+### ADMIN_UPDATE
