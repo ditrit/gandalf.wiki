@@ -1,5 +1,3 @@
-# TODO WORKER ADMIN
-
 Le worker admin permet la gestion des autres workers.
 
 # Communication
