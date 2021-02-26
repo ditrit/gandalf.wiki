@@ -3,7 +3,6 @@ Les workers sont la partie fonctionnelle d’un connecteur.
 
 ## Démarrage des workers
 
-
 Les workers sont demarrés par le worker admin apres avoir récupérer ca configuration. Ce qui lui permet de validé ca configuration. De plus la configuration des workers (hors nom logique, adresse de bind gRPC, et le timeout) sont passé par l’entrée standard du worker sous forme de json.
 
 ## Récupération des workers
@@ -24,13 +23,27 @@ Le worker base permet d’abstraire certaines fonctionnalités du worker tel que
 worker.
 
 Il s’agit d’une structure composé de:
-- Version : La version du worker
-- Commandes : La liste des commandes gérer par le worker.
-- Client : Un client gandalf 
-- Deux fonctions surchargeables : 
-  - Start func() clientGandalf: Permettant de passé au worker sont nom logique, timeout 	max, et les 	adresses gRPC de ces
-connecteurs.
-  - SendCommands func(clientGandalf, version, commandes) Permettant d’envoyer a la partie routeur les 	listes des commandes gérer 	par le worker, ce qui lui permettra de validé ca configuration.
+```
+type Worker struct {
+	major             int64
+	minor             int64
+	identity          string
+	timeout           string
+	connections       []string
+	clientGandalf     *goclient.ClientGandalf
+	OngoingTreatments *gomodels.OngoingTreatments
+	WorkerState       *gomodels.WorkerState
+	CommandsFuncs     map[string]func(clientGandalf *goclient.ClientGandalf, major int64, command msg.Command) int
+	EventsFuncs       map[gomodels.TopicEvent]func(clientGandalf *goclient.ClientGandalf, major int64, event msg.Event) int
+	//Start             func() *goclient.ClientGandalf
+	Stop         func(clientGandalf *goclient.ClientGandalf, major, minor int64, workerState *gomodels.WorkerState)
+	SendCommands func(clientGandalf *goclient.ClientGandalf, major, minor int64, commandes []string) bool
+	//Execute      func()
+}
+```
+
+## Worker
+Le worker contient l'implémentation des fonctions voulu pour le connecteur.
 
 # Creation des workers
 Pour créer des workers, il est nécessaire d’avoir un client gandalf er une base de worker dans le langage de programmation choisis.
