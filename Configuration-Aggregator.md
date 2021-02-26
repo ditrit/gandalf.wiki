@@ -61,10 +61,15 @@
 ## Specific options
 
 ### Port API
- --api_port
+```
+--api_port <int>
+```
 ### Tenant
- --tenant
+```
+--tenant <string>
+```
 ### Cluster
- --cluster
+```
+--cluster <string>
+```
 ### Secret
- --secret
