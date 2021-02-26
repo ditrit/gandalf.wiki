@@ -62,7 +62,7 @@ L'attente de la réponse s'effectue via un appel une fonction d'attente dans la 
 
 - Le message est receptionné. Récupération du payload de la réponse. Mise à jour de la configuration et des langages pivots.
 
-# Fonctionnement
+# Initialisation
 Un connecteur s'initialise en plusieurs étape :
 
 
