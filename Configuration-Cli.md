@@ -16,6 +16,27 @@
 
 ## Specific Options
 
-### Commands
-
-### Domain
+### Create
+```
+create <user|tenant|role|domain>
+```
+### List
+```
+list <user|tenant|role|domain>
+```
+### Update
+```
+update <user|tenant|role|domain>
+```
+### Delete
+```
+delete <user|tenant|role|domain>
+```
+### Declare
+```
+declare <cluster|agregator|connector> <name>
+```
+### Login
+```
+login <username> <password>
+```
