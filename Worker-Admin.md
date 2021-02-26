@@ -1,7 +1,7 @@
 Le worker admin permet la gestion des autres workers.
 
 # Communication
-
+Le worker admin communique en gRPC avec le routeur grace au [client gandalf](Librairie)
 
 # Initialisation
 
