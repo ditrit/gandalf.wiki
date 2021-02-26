@@ -1,1 +1,5 @@
-test
+# Command
+```
+./gandalf cli <options>
+```
+# Options
