@@ -1,16 +1,5 @@
 Les workers sont la partie fonctionnelle d’un connecteur.
 
-# Démarrage des workers
-
-Les workers sont demarrés par le worker admin apres avoir récupérer ca configuration. Ce qui lui permet de validé ca configuration. De plus la configuration des workers (hors nom logique, adresse de bind gRPC, et le timeout) sont passé par l’entrée standard du worker sous forme de json.
-
-# Récupération des workers
-
-Les workers sont récuperer grâce a une url et sont placé dans un repertoire fournis lors de la configuration d’un connecteur. L’organisation des repertoires de l’url cible doit être : {url}/{connecteurType}/{produit}/{versionMajor}/{versionMinor}/
-
-# Configuration des workers
-La configuration des workers est contenu dans des fichiers (.yaml) qui sont passé au connecteur.
-
 # Fonctionnement des workers
 Les workers fonctionne grace à trois composants : Un client, une base de worker, et le worker.
 
