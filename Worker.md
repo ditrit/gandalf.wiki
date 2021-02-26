@@ -1,4 +1,3 @@
-## TODO Workers :
 Les workers sont la partie fonctionnelle d’un connecteur.
 
 ## Démarrage des workers
