@@ -49,10 +49,16 @@ Le worker admin met en place la mise à jour selon l'option spécifié:
 
 ## Mise en place des commandes
 
-### ADMIN_GET_WORKER
+Le worker admin enregistre ces commandes.
 
+### ADMIN_GET_WORKER
+Permet de récuperer une version d'un worker
 
 ### ADMIN_START_WORKER
+Permet de start une version d'un worker
 ### ADMIN_STOP_WORKER
+Permet de stop une version d'un worker
 ### ADMIN_GET_LAST_VERSION_WORKER
+Permet de récuperer la dernière version d'un worker
 ### ADMIN_UPDATE
+Permet la mise à jour d'un worker
