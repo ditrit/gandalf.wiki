@@ -55,5 +55,37 @@ Pour créer des workers, il est nécessaire d’avoir un client gandalf er une b
 ## Worker base 
 [Voir plus haut](#Worker-base)
 
-## Worker produit
-Il suffit ensuite de créer un worker produit qui implémente les commande du connecteu. Et de les enregistrer aupres du worker base. Celle ci seront demaré par la fonction Run() du worker base. Il est aussi nécessaire de recuperer la configuration des workers dans l’entrée standard sous forme de json.
+## Worker
+Pour créer un worker il faut:
+
+- Initialiser la version major et minor
+```
+var major = int64(1)
+var minor = int64(0)
+```
+
+- Récuperer les valeurs de l'entré standard en json
+```
+input := bufio.NewScanner(os.Stdin)
+input.Scan()
+```
+
+- Il faut initialiser le worker base
+```
+worker := worker.NewWorker(major, minor)
+```
+
+- Il suffit ensuite d'implementer les fonctions voulu pour le connecteur.
+  - Command
+```
+{Nom_fonction}(clientGandalf *goclient.ClientGandalf, major int64, command msg.Command)
+```
+  - Event
+```
+{Nom_fonction}(clientGandalf *goclient.ClientGandalf, major int64, event msg.Event)
+```
+
+- Et pour finir enregistrer les fonctions auprés du worker base
+```
+worker.RegisterCommandsFuncs("{Nom_fonction}", {Nom_fonction})
+```
