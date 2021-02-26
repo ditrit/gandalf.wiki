@@ -34,6 +34,8 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
         - [Réception/Envoi d'un message de type command](Fonctionnement-Aggregator#Réception/Envoi-d'un-message-de-type-command)
         - [Réception/Envoi d'un message de type config](Fonctionnement-Aggregator#Réception/Envoi-d'un-message-de-type-config)
   - [Fonctionnement Connector](Fonctionnement-Connector)
+  - [Fonctionnement Worker Admin](Fonctionnement-Worker-Admin)
+  - [Fonctionnement Worker](Fonctionnement-Worker)
 - [Configuration](Configuration)
 - [Administration](Administration)
   - [Les super administrateurs](Administration#Les-super-administrateurs)
