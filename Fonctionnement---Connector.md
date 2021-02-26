@@ -10,7 +10,7 @@ Les connecteurs sont structurés en deux niveaux:
    - Un routeur (et donc un connecteur) particulier possède une unique shoset.
 
 
-# Communication:
+# Communication
 ## Type de message
 Voir [Message](Message) 
 
