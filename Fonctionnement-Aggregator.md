@@ -35,8 +35,8 @@ On itère sur les connexions sélectionnées (de la même manière que dans le c
 
 Le message, le type de sa provenance ("connecteur" ou "cluster") et sa provenance (sa connexion d'origine) sont lus sur la queue des configs.
 - Si le tenant indiqué dans l'événement n'est pas celui défini pour l'agrégateur, la config n'est pas transmise. Par contre, un événement de type "erreur" est envoyé (uniquement vers le cluster ?). 
-- Si la provenance de la configs est de type "connecteur", les connexions à destination du cluster sont sélectionnées. 
-- Si la provenance de la configs est de type "cluster", la destination (nom logique du connecteur vers lequel acheminer le message) est extraite du message et les connexions vers cette destination sont sélectionnées. 
+- Si la provenance de la config est de type "connecteur", les connexions à destination du cluster sont sélectionnées. 
+- Si la provenance de la config est de type "cluster", la destination (nom logique du connecteur vers lequel acheminer le message) est extraite du message et les connexions vers cette destination sont sélectionnées. 
 - Envoi de la config sur une connexion.
 
 
