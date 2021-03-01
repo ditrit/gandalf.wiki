@@ -34,7 +34,7 @@ delete <user|tenant|role|domain>
 ```
 ### Declare
 ```
-declare <cluster|agregator|connector> <name>
+declare <cluster|agregator|connector>
 ```
 ### Login
 ```
