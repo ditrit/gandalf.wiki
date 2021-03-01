@@ -34,9 +34,21 @@ Les membres du cluster sont accédés par chacun des agrégateurs d'une solution
 
 ### Réception/Envoi d'un message de type configuration
 
+- Un message est transmis par une instance d'agrégateur ou de cluster. 
+- Le cluster recupere la configuration logique.
+- Le message est transmis vers l'agrégateur ou le cluster source. 
+
 ### Réception/Envoi d'un message de type configuration database
 
+- Un message est transmis par une instance d'agrégateur. 
+- Le cluster recupere la configuration de la base de donnée en fonction du tenant.
+- Le message est transmis vers l'agrégateur source. 
+
 ### Réception/Envoi d'un message de type secret
+
+- Un message est transmis par une instance d'agrégateur. 
+- Le cluster valide le secret.
+- Le message est transmis vers l'agrégateur source. 
 
 # Initialisation
 
