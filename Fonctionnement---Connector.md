@@ -60,7 +60,28 @@ L'attente de la réponse s'effectue via un appel une fonction d'attente dans la 
 
 ### Reception d'un message type config
 
-- Le message est receptionné. Récupération du payload de la réponse. Mise à jour de la configuration et des langages pivots.
+- Le message est receptionné. Récupération du payload de la réponse. 
+- Mise à jour de la configuration et des langages pivots.
+
+### Envoi d'un message type configuration
+
+- La shoset est connectée aux différentes instances d'un unique agrégateur.
+- On identifie l'ensemble des connexions correspondant à ces instances :il s'agit de l'ensemble des connexions de la shoset.
+- Envoi de la configuration sur une connexion
+
+### Reception d'un message type configuration
+- Le message est receptionné. Récupération du payload de la réponse.
+- Mise à jour de la configuration logique.
+
+### Envoi d'un message type secret
+
+- La shoset est connectée aux différentes instances d'un unique agrégateur.
+- On identifie l'ensemble des connexions correspondant à ces instances :il s'agit de l'ensemble des connexions de la shoset.
+- Envoi du secret sur une connexion
+
+### Reception d'un message type secret
+- Le message est receptionné
+- Récupération du payload de la réponse qui valide ou non le secret.
 
 # Initialisation
 Un connecteur s'initialise en plusieurs étape :
