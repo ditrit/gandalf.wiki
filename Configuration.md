@@ -18,3 +18,4 @@ Il existe deux CLIs pour un seul binaire.
 - [Configuration Cluster](Configuration-Cluster)
 - [Configuration Aggregator](Configuration-Aggregator)
 - [Configuration Connector](Configuration-Connector)
+- [Configuration Cli](Configuration-Cli)
