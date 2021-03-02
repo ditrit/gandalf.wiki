@@ -1,5 +1,5 @@
 # Schema
-![alt text](images/schemagandalf.png "gandalf schéma")
+![alt text](https://github.com/ditrit/gandalf/blob/master/core/images/schemagandalf.png "gandalf schéma")
 # Content
 - [Fonctionnement Cluster](Fonctionnement-Cluster)
 - [Fonctionnement Aggregator](Fonctionnement-Aggregator)
