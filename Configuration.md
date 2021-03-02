@@ -9,7 +9,7 @@ Il existe deux CLIs pour un seul binaire.
 ./gandalf start <composant> <options>
 ```
 
-## API
+## CLI
 ```
 ./gandalf cli <options>
 ```
