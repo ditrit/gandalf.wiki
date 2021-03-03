@@ -6,17 +6,17 @@ Les super-administrateurs sont les utilisateurs de plus haut niveau Gandalf. Ils
 
 Les super-administrateurs peuvent :
 
-ajouter / supprimer les tenants ;
+- ajouter / supprimer les tenants 
 
-réaliser les gestes d'administration technique de niveau cluster, soit :
+- réaliser les gestes d'administration technique de niveau cluster, soit :
 
-l'ajout / suppression de nouveaux membres au cluster,
+- l'ajout / suppression de nouveaux membres au cluster,
 
-l'arrêt / redémarrage / montée de version d'un cluster Gandalf dans sa globalité,
+- l'arrêt / redémarrage / montée de version d'un cluster Gandalf dans sa globalité,
 
-gérer la configuration du cluster ;
+- gérer la configuration du cluster ;
 
-créer / supprimer d'autres super-administrateurs.
+- créer / supprimer d'autres super-administrateurs.
 
 Les super-administrateurs ne peuvent pas :
 
