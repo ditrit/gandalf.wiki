@@ -182,13 +182,13 @@ Ils permettent de gèrer les domaines, les utlisateurs, les contextes applicatif
 
 useradmin : sur son périmètre d'accès (qui est un sous-domaine du tenant), il peut :
 
-créer et gérer des utlisateurs,
+- créer et gérer des utlisateurs,
 
-créer et gérer des sous-domaines sur son périmètre d'accès
+- créer et gérer des sous-domaines sur son périmètre d'accès
 
-créer et gérer des rôles
+- créer et gérer des rôles
 
-affecter des droits d'administration et d'accès sur les domaines de son périmètre d'accès aux utilisateurs.
+- affecter des droits d'administration et d'accès sur les domaines de son périmètre d'accès aux utilisateurs.
 
 connectoradmin : il possède les droits lui permettant de déclarer et de gérer (suppression comprise) des connecteurs sur un domaine applicatif dooné. La déclaration, l'initialisation, la mise à jour d'un connecteur suit exactement les mêmes principes que ceux décrits pour les membres du cluster et les instances d'agrégateur.
 
