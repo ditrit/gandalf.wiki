@@ -10,13 +10,13 @@ Les super-administrateurs peuvent :
 
 - réaliser les gestes d'administration technique de niveau cluster, soit :
 
-- l'ajout / suppression de nouveaux membres au cluster,
+  - l'ajout / suppression de nouveaux membres au cluster
 
-- l'arrêt / redémarrage / montée de version d'un cluster Gandalf dans sa globalité,
+  - l'arrêt / redémarrage / montée de version d'un cluster Gandalf dans sa globalité
 
-- gérer la configuration du cluster ;
+  - gérer la configuration du cluster
 
-- créer / supprimer d'autres super-administrateurs.
+  - créer / supprimer d'autres super-administrateurs
 
 Les super-administrateurs ne peuvent pas :
 
@@ -100,15 +100,15 @@ Le premier compte administrateur de tenant créé pour un tenant (cf. Gestion de
 
 Les administrateurs de tenant peuvent :
 
-créer / supprimer d'autres administrateurs de tenant ;
+- créer / supprimer d'autres administrateurs de tenant
 
-gérer la configuration du tenant ;
+- gérer la configuration du tenant
 
-gérer les utilisateurs du tenant ;
+- gérer les utilisateurs du tenant
 
-déclarer et gérer les agrégateurs du tenant ;
+ - déclarer et gérer les agrégateurs du tenant
 
-redémarrer / mettre à jour les composants Gandalf du tenant dans sa globalité,
+- redémarrer / mettre à jour les composants Gandalf du tenant dans sa globalité
 
 ## Gestion des administrateurs de tenant
 
