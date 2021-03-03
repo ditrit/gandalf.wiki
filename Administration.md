@@ -38,11 +38,11 @@ Lors de sa première connexion, un super administrateur doit obligatoirement, co
 
 Une fois son mot de passe modifié, le super-administrateur peut gérer les comptes de super-administrateurs. Il lui est possible de :
 
-modifier son propre mot de passe ;
+- modifier son propre mot de passe ;
 
-créer un nouveau compte de type super administrateur en lui affectant l'identifiant de son choix ;
+- créer un nouveau compte de type super administrateur en lui affectant l'identifiant de son choix ;
 
-supprimer un compte de type super administrateur s'il y a plus de 2 comptes super-administrateurs existants.
+- supprimer un compte de type super administrateur s'il y a plus de 2 comptes super-administrateurs existants.
 
 La création d'un compte de type super-administrateur génère un mot de passe temporaire. Comme pour le premier super administrateur, tout nouveau super administrateur doit changer son mot de passe à sa première connexion.
 
