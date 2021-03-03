@@ -82,11 +82,11 @@ Les mises à jour peuvent être planifiées de manière ponctuelle ou récurrent
 
 Les super administrateurs peuvent modifier la configuration du cluster. Il s'agit notamment :
 
-du nom du cluster
+- du nom du cluster
 
-de la configuration de la base de données secondaire [non existant pour le MVP]
+- de la configuration de la base de données secondaire [non existant pour le MVP]
 
-de l'url de base du repository Gandalf (par défaut le git Gandalf)
+- de l'url de base du repository Gandalf (par défaut le git Gandalf)
 
 # Les administrateurs de tenant
 
@@ -126,11 +126,11 @@ Contrairement aux autres comptes utlisateurs au sein du même tenant, les compte
 
 Les administrateurs de tenant peuvent gérer la configuration du tenant. Il s'agit notamment :
 
-du nom du tenant ;
+- du nom du tenant ;
 
-de la configuration de la chaîne d'authentification (local, ldap/ad, délégation) ;
+- de la configuration de la chaîne d'authentification (local, ldap/ad, délégation) ;
 
-l'url du repository Gandalf pour le tenant (par défaut celle définie au niveau cluster)
+- l'url du repository Gandalf pour le tenant (par défaut celle définie au niveau cluster)
 
 ## Gestion des utilisateurs du tenant
 
