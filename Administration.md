@@ -114,11 +114,11 @@ Les administrateurs de tenant peuvent :
 
 Un compte administrateur de tenant permet à celui qui l'utilise de gérer les comptes d'administrateur de tenant du tenant auquel il appartient. Cette gestion respecte les mêmes principes que les comptes de type super administrateur :
 
-les comptes *administrateur de tenant sont des comptes locaux ;
+- les comptes *administrateur de tenant sont des comptes locaux ;
 
-au moins un compte supplémentaire administrateur de tenant de secours doit être créé avant qu'il soit possible de gérer d'autres types de ressources ;
+- au moins un compte supplémentaire administrateur de tenant de secours doit être créé avant qu'il soit possible de gérer d'autres types de ressources ;
 
-un administrateur de tenant ne peut supprimer un compte administrateur de tenant que si au moins 2 autres comptes administrateurs de tenant existent.
+- un administrateur de tenant ne peut supprimer un compte administrateur de tenant que si au moins 2 autres comptes administrateurs de tenant existent.
 
 Contrairement aux autres comptes utlisateurs au sein du même tenant, les comptes administrateur de tenant ne peuvent être synchronisés avec un annnuaire d'entreprise où utiliser la délagation d'identité.
 
