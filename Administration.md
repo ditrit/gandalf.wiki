@@ -142,11 +142,11 @@ Par défaut, les utlisateurs créés par les administrateurs de tenant sont des 
 
 Le rôle d'administrateur racine de tenant permet à un utlisateur :
 
-de définir / modifier / supprimer des domaines applicatifs (qui sont des sous-domaine du domaine racine du tenant) ;
+- de définir / modifier / supprimer des domaines applicatifs (qui sont des sous-domaine du domaine racine du tenant)
 
-de définir / modifier / supprimer les utlisateurs disposant de droits sur des domaines applicatifs du tenant ;
+- de définir / modifier / supprimer les utlisateurs disposant de droits sur des domaines applicatifs du tenant
 
-Si les droits nécessaires lui ont été octroyés, un utlisateur du domaine peut gérer les connecteurs Gandalf.
+- Si les droits nécessaires lui ont été octroyés, un utlisateur du domaine peut gérer les connecteurs Gandalf.
 
 Par contre, les utilisateurs du domaine ne peuvent en aucun cas créer ou supprimer les agrégateurs. seuls les administrateurs de tenant le peuvent.
 
