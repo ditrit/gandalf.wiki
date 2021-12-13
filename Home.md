@@ -1,7 +1,7 @@
 # Gandalf
 La solution Gandalf (Gandalf is A Natural Devops Application Life-cycle Framework) a pour unique objectif de faciliter l’adoption du DevOps sur tout le cycle de vie DevOps sans imposer de choix ou présupposés technologiques ou de produits.
 
-https://ditrit.io/gandalf/
+https://ditrit.io/
 
 ## Architecture :
 
