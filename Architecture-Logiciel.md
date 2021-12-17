@@ -1,4 +1,5 @@
 # Schema
+![alt text](https://github.com/ditrit/gandalf/blob/master/core/images/diagram_logicielle.png "gandalf schéma")
 # Cluster
 Le Cluster a pour fonctionnalité:
 - Le routage des Commands et Events
