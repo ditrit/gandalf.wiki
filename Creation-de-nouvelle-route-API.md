@@ -27,7 +27,7 @@ Contient les structures de données de gandalf
 Remarque: La plupart des structures de données Gandalf utilise la structure Model.go qui permet d'ajouter les champs (ID, CreatedAt, UpdatedAt, DeletedAt) a la structure.
 
 ## Creation d'une nouvelle route API:
-- Etape 1 : Creation du models si besoin (gandalf/core/models)
+- Etape 1 : Creation du models si besoin (gandalf/core/models) et mise à jours du fichier (gandalf/core/cluster/database/databaseConnection.go)
 - Etape 2 : Creation du DAO si besoin (gandalf/core/aggregator/api/dao)
 - Etape 3 : Creation du fichier api_[_models_].go (gandalf/core/aggregator/api)
 - Etape 4 : Ecriture des fonctions necessaires au fonctionnement dans le fichier api_[_models_].go
@@ -46,7 +46,7 @@ type Toto struct {
 }
 
 ```
-
+> Mise à jour du AutoMigrate de la fonction "InitGandalfDatabase" et "InitTenantDatabase"
 - Etape 2 : Creation du DAO totoDAO.go dans gandalf/core/aggregator/api/dao
 ```go
 package dao
