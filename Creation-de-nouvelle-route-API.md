@@ -8,7 +8,8 @@ gandalf/core/aggregator/api/api_[_models_].go
 Contient les fonctions (create/update/list/read/delete/etc...) utiliser par les routes de routers.go
 
 gandalf/core/aggregator/api/middleware.go
-Contient la fonction IsAuthorized() qui permet la verification du token JWT
+Contient la fonction IsAuthorized() qui permet la verification du token JWT. Actuellement on ne verifie que l'authentification de l'utilisateur. 
+TODO: Gestion des habilitations dans la fonction IsAuthorized()
 
 gandalf/core/aggregator/api/logger.go
 Contient le code pour logger les appels de l'API
