@@ -36,7 +36,7 @@ Remarque: La plupart des structures de données Gandalf utilise la structure Mod
 
 
 ## Example d'une nouvelle route API Toto:
-- Etape 1 : Creation du models toto.go dans gandalf/core/models et mise à jour du AutoMigrate de la fonction "_InitGandalfDatabase_" et "_InitTenantDatabase_" dans gandalf/core/cluster/database/databaseConnection.go
+- Etape 1 : Creation du models toto.go dans gandalf/core/models et mise à jour du AutoMigrate des fonctions "_InitGandalfDatabase_" et "_InitTenantDatabase_" dans gandalf/core/cluster/database/databaseConnection.go
 ```go
 package models
 
