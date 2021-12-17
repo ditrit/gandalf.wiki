@@ -1,4 +1,4 @@
-La CLI Gandalf permet de gerer aussi bien le demarrage d'un composant (Cluster/Aggregator/Connector) que la CLI de l'API. Cela se fait a l'aide de la librairie _Verdeter_.
+La CLI Gandalf permet de gerer aussi bien le demarrage d'un composant (Cluster/Aggregator/Connector) que la CLI de l'API. Cela se fait a l'aide de la librairie _Verdeter_. Les clés sont configurable par ligne de commande, fichier et/ou variable d'environment.
 
 
 # Root
