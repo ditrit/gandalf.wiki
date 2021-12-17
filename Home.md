@@ -13,7 +13,8 @@ Les agrégateurs Gandalf cloisonnent et simplifient l’architecture réseau.
 Les connecteurs Gandalf assurent la communication avec les briques du SI.
 
 
-## Content : 
+## Content :
+- [Architecture Logicielle](Architecture-Logicielle) 
 - [Fonctionnement](Fonctionnement)
   - [Fonctionnement Cluster](Fonctionnement-Cluster)
     - [Communication](Fonctionnement-Cluster#Communication)
