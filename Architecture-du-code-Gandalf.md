@@ -42,4 +42,4 @@
 - gandalf/libraries: Contient les librairies Grpc
 
 ## Verdeter
-gandalf/verdeter: Contient la librairie pour la configuration de Gandalf
+- gandalf/verdeter: Contient la librairie pour la configuration de Gandalf
