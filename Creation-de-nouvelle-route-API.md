@@ -19,7 +19,7 @@ Contient les routes et le routeurs utilisé par l'API
 gandalf/core/aggregator/api/apiServer.go
 Contient le code pour le serveur de l'API
 
-gandalf/core/aggregator/api/dao/<models>DAO.go
+gandalf/core/aggregator/api/dao/[_models_]DAO.go
 Contient les fonctions de liaison avec l'ORM GORM.
 
 gandalf/core/models
