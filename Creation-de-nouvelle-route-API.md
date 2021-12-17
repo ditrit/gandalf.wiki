@@ -4,7 +4,7 @@
 ## Structure:
 L'api est repartie en plusieur fichiers
 
-gandalf/core/aggregator/api/api_[models].go
+gandalf/core/aggregator/api/api_[_models_].go
 Contient les fonctions (create/update/list/read/delete/etc...) utiliser par les routes de routers.go
 
 gandalf/core/aggregator/api/middleware.go
