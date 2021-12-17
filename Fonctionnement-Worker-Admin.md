@@ -60,3 +60,10 @@ Permet de stop une version d'un worker
 Permet de récuperer la dernière version d'un worker
 ### ADMIN_UPDATE
 Permet la mise à jour d'un worker
+
+
+# Rolling Update
+Le worker admin peut à l'aide d'une commande _ADMIN_UPDATE_ mettre à jour un worker. Cette mise à jour se déroule en plusieurs étapes:
+- Démarrage de la nouvelle version du worker
+- Si le worker demarre correctement, le worker de la précedente version est mis en stand by, c'est à dire qu'il n'accepte plus de nouvelle Command ou Event mais continue d'executer les Commands en cours.
+- A la fin de l'execution des Commands en cours, le worker de la version précedente s'arrete.
