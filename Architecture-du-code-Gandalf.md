@@ -2,8 +2,8 @@
 ## Connectors 
 - gandalf/connectors: Contient les projets connecteurs Gandalf
 
-## gandalf/core 
-Contient le projet Gandalf
+## Core
+- gandalf/core: Contient le projet Gandalf
 
 ### Aggregator
 - gandalf/core/aggregator: Contient le code des aggregators Gandalf
