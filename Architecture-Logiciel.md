@@ -13,8 +13,5 @@ L'aggregateur a pour fonctionnalité:
 - Héberge l'API
 
 # Connecteur
-Le connecteur est divisé en 2 parties: 
-Le routeur
-
 Le connecteur a pour fonctionnalité:
 - Gere les communications entre Gandalf et un produit par communication gRPC
