@@ -76,3 +76,6 @@ La base de données est embarqué dans les différents noeuds du cluster gandalf
 
 # Sauvegarde des connexions
 Sauvegarde des connexions des clusters pour palier a une interuption de service.
+
+# Puit de donnée
+Les Commands et Events qui transite au sein d'un système Gandalf sont enregistré dans un puit de donnée pour assuré une tracabilité
