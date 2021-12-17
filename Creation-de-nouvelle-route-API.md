@@ -46,7 +46,18 @@ type Toto struct {
 }
 
 ```
-> Mise à jour du AutoMigrate de la fonction "InitGandalfDatabase" et "InitTenantDatabase"
+ Mise à jour du AutoMigrate de la fonction "InitGandalfDatabase" et "InitTenantDatabase"
+```go
+// InitGandalfDatabase : Gandalf database init.
+func (dc DatabaseConnection) InitGandalfDatabase(gandalfDatabaseClient *gorm.DB, logicalName, bindAddress string) (login []string, password []string, err error) {
+	gandalfDatabaseClient.AutoMigrate(&models.State{}, &models.Event{}, &models.Tenant{}, &models.SecretAssignement{},
+		&models.Command{}, &models.Authorization{}, &models.Role{}, &models.User{}, &models.Domain{},
+		&models.Pivot{}, &models.ProductConnector{}, &models.ConnectorProduct{}, &models.Key{}, &models.CommandType{}, &models.EventType{},
+		&models.ResourceType{}, &models.Resource{}, &models.KeyValue{}, &models.LogicalComponent{}, &models.EventTypeToPoll{}, &models.Heartbeat{},
+		&models.Tag{}, &models.Library{}, &models.Product{}, &models.Environment{}, &models.EnvironmentType{}, &models.Toto{})
+...
+```
+
 - Etape 2 : Creation du DAO totoDAO.go dans gandalf/core/aggregator/api/dao
 ```go
 package dao
