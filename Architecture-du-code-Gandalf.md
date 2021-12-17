@@ -1,6 +1,6 @@
 # Architecture du code gandalf
-## gandalf/connectors 
-Contient les projets connecteurs Gandalf
+## Connectors 
+- gandalf/connectors: Contient les projets connecteurs Gandalf
 
 ## gandalf/core 
 Contient le projet Gandalf
