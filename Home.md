@@ -35,6 +35,7 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
   - [Fonctionnement Worker](Fonctionnement-Worker)
     - [Fonctionnement des workers](Fonctionnement-Worker#Fonctionnement-des-workers)
     - [Creation des workers](Fonctionnement-Worker#Creation-des-workers)
+  - [Fonctionnement Cli](Fonctionnement-Cli)
 - [Configuration](Configuration)
   - [Configuration Cluster](Configuration-Cluster)
     - [Command](Configuration-Cluster#Command)
