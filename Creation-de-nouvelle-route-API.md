@@ -30,7 +30,7 @@ Remarque: La plupart des structures de données Gandalf utilise la structure Mod
 - Etape 1 : Creation du models si besoin (gandalf/core/models)
 - Etape 2 : Creation du DAO si besoin (gandalf/core/aggregator/api/dao)
 - Etape 3 : Creation du fichier api_<models>.go (gandalf/core/aggregator/api)
-- Etape 4 : Ecriture des fonctions necessaires au fonctionnement dans le fichier api_<models>.go
+- Etape 4 : Ecriture des fonctions necessaires au fonctionnement dans le fichier api_[_models_].go
 - Etape 5 : Ajout des routes dans le fichier gandalf/core/aggregator/routers.go utilisants les fonctions precedemment ecrite dans le fichier api_<models>.go
 - Etape 6 : Mise à jours de la documentation Swagger (https://app.swaggerhub.com/apis/ditrit/Gandalf/1.0.0-oas3) ainsi que celle situé dans le fichier gandalf/core/aggregator/api/swagger.yaml
 
