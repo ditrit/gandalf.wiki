@@ -14,7 +14,7 @@ Les connecteurs Gandalf assurent la communication avec les briques du SI.
 
 
 ## Content :
-- [Architecture Logicielle](Architecture-Logicielle) 
+- [Architecture Logiciel](Architecture-Logiciel) 
 - [Fonctionnement](Fonctionnement)
   - [Fonctionnement Cluster](Fonctionnement-Cluster)
     - [Communication](Fonctionnement-Cluster#Communication)
